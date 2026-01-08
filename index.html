@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My Simple Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>My Simple Store</h1>
+
+      <div class="product">
+        <span>Oraimo AirBuds - <b>GHC 241</b></span>
+        <button onclick="addToCart('Oraimo AirBuds', 241)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <span>MacBook Pro - <b>GHC 30000</b></span>
+        <button onclick="addToCart('MacBook Pro', 30000)">Add to Cart</button>
+      </div>
+
+      <div class="product">
+        <span>T-Shirt - <b>GHC 50</b></span>
+        <button onclick="addToCart('T-Shirt', 50)">Add to Cart</button>
+      </div>
+
+      <hr />
+
+      <div class="cart-section">
+        <h2>Your Shopping Cart</h2>
+        <div id="cart-list"></div>
+        <p id="total-price">Total: GHC 0</p>
+      </div>
+    </div>
+
+    <script src="main.js"></script>
+  </body>
+</html>
